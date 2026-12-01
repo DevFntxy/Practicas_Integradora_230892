@@ -1,0 +1,29 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "Mi línea del tiempo · Congreso NEXT 2026",
+    "quality_profile": "showcase"
+  },
+  "lanes": [
+    { "id": "congreso", "label": "Participación en NEXT" }
+  ],
+  "mainPath": ["lunes", "martes", "miercoles", "jueves", "viernes"],
+  "nodes": [
+    { "id": "lunes", "lane": "congreso", "col": 0, "type": "frontend", "label": "Lunes 23", "sublabel": "8 actividades", "tag": "DÍA 1" },
+    { "id": "martes", "lane": "congreso", "col": 1, "type": "backend", "label": "Martes 24", "sublabel": "2 actividades", "tag": "DÍA 2" },
+    { "id": "miercoles", "lane": "congreso", "col": 2, "type": "backend", "label": "Miércoles 25", "sublabel": "6 actividades", "tag": "DÍA 3" },
+    { "id": "jueves", "lane": "congreso", "col": 3, "type": "backend", "label": "Jueves 26", "sublabel": "2 actividades", "tag": "DÍA 4" },
+    { "id": "viernes", "lane": "congreso", "col": 4, "type": "external", "label": "Viernes 27", "sublabel": "7 actividades", "tag": "DÍA 5" }
+  ],
+  "edges": [
+    { "from": "lunes", "to": "martes", "role": "main" },
+    { "from": "martes", "to": "miercoles", "role": "main" },
+    { "from": "miercoles", "to": "jueves", "role": "main" },
+    { "from": "jueves", "to": "viernes", "role": "main" }
+  ],
+  "cards": [
+    { "dot": "emerald", "title": "Evidencias fotográficas", "items": ["Martes 24: evidencias/martes.jpg", "Viernes 27: evidencias/viernes1.jpg"] },
+    { "dot": "slate", "title": "Cobertura del itinerario", "items": ["25 actividades registradas", "Asistencia considerada en todas, según indicación de la persona asistente", "Fechas del congreso: 23–27 de noviembre de 2026"] }
+  ]
+}
